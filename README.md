@@ -11,7 +11,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab04_ArraysCollections
+dotnet run
 ```
 
 ## Результат виконання
